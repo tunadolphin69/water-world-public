@@ -9,7 +9,7 @@ A little home for my water-themed 3D creations — creatures, models, and experi
 | File | What it is |
 | --- | --- |
 | `sea_turtle_dragon_full_rigid_shell.glb` | Sea turtle dragon, full rigid shell — full-size textured model, rigged & animated (idle / swim / walk) |
-| `Meshy_AI_Textured_Sea_Turtle_Dragon_20261129_animated_All_animation (1).glb` | Sea turtle dragon — textured, rigged & animated (idle / swim / walk) |
+| `sea_turtle_dragon_animated.glb` | Sea turtle dragon — textured, rigged & animated (idle / swim / walk) |
 | `lean_poison_wyrm_strike_forward.glb` | Lean poison wyrm — rigged & animated (idle / slither / swim / strike / roar / coil threat / hit / death) |
 
 ## Viewing the models
